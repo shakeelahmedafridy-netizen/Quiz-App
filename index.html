@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="theme-toggle" id="theme-toggle" title="Toggle Dark/Light Mode">
+        <i class="fas fa-moon"></i>
+    </div>
+
+    <div class="app-container">
+        <!-- Start Screen -->
+        <div class="screen active" id="start-screen">
+            <h1>Tech Quiz Challenge</h1>
+            <p>Test your knowledge in HTML, CSS, and JavaScript. There are 20 questions waiting for you.</p>
+            <button class="btn primary-btn" id="start-btn">Start Quiz <i class="fas fa-play"></i></button>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div class="screen" id="quiz-screen">
+            <div class="quiz-header">
+                <span class="question-counter">Question <span id="current-question-num">1</span>/20</span>
+                <span class="score-display">Score: <span id="current-score">0</span></span>
+            </div>
+            
+            <div class="progress-bar">
+                <div class="progress" id="progress"></div>
+            </div>
+
+            <h2 class="question-text" id="question-text">Question text goes here?</h2>
+            
+            <div class="options-container" id="options-container">
+                <!-- Options will be injected here via JS -->
+            </div>
+            
+            <div class="quiz-footer">
+                <button class="btn secondary-btn" id="next-btn" disabled>Next Question <i class="fas fa-arrow-right"></i></button>
+            </div>
+        </div>
+
+        <!-- Result Screen -->
+        <div class="screen" id="result-screen">
+            <div class="result-icon">
+                <i class="fas fa-trophy"></i>
+            </div>
+            <h2>Quiz Completed!</h2>
+            <p>You scored <span id="final-score" class="highlight-score">0</span> out of 20.</p>
+            <p class="feedback-msg" id="feedback-msg">Great job!</p>
+            <button class="btn primary-btn" id="restart-btn"><i class="fas fa-redo"></i> Restart Quiz</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>Developed by <strong>Shakeel Ahmed</strong></p>
+    </footer>
+
+    <script src="questions.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
